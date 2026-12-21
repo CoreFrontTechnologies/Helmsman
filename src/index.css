@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F6F3EB;
+    color: #101F30;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B85327;
+    outline-offset: 2px;
+  }
+}
+
+/* Signature graph-paper grid inspired by mailwright.tech light editorial canvas */
+.bg-chart-grid {
+  background-color: #F6F3EB;
+  background-image:
+    linear-gradient(to right, rgba(222, 220, 211, 0.52) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(222, 220, 211, 0.52) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-chart-grid-paper {
+  background-color: #FCFBF7;
+  background-image:
+    linear-gradient(to right, rgba(222, 220, 211, 0.38) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(222, 220, 211, 0.38) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-navy-grid {
+  background-color: #101F30;
+  background-image:
+    linear-gradient(to right, rgba(222, 220, 211, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(222, 220, 211, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
